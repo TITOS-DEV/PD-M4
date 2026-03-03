@@ -1,4 +1,4 @@
 /node_modules
 /.env
 /uploads
-/package.json
+/package.json-lock.json
